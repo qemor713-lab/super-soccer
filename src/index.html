@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Soccer - Coming Soon</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <audio id="bgMusic" loop>
+            <source src="https://actions.google.com/sounds/v1/science_fiction/low_latency_glitch_vibe.mp3" type="audio/mpeg">
+        </audio>
+
+        <div id="comingSoonPage" class="overlay">
+            <h1>MAAF!</h1>
+            <p>Sorry, kami tidak mendapatkan anda bermain game ini</p>
+            <p><span class="highlight">SUPER SOCCER Game</span> akan di release pada tanggal:</p>
+            <h2 class="date-text">26 MARCH atau 30 MARCH</h2>
+            <p class="footer-msg">Sila tunggu sehingga tanggal tersebut.</p>
+        </div>
+
+        <div id="mainMenu" class="overlay" style="display: none;">
+            <h1>SUPER SOCCER</h1>
+            <p id="highScoreDisplay">REKOD TERTINGGI: 0</p>
+            <button class="menu-btn" onclick="startGame()">PLAY</button>
+            <button class="menu-btn" onclick="openSettings()">SETTINGS</button>
+        </div>
+
+        <div id="settingsMenu" class="overlay" style="display: none;">
+            <h1>SETTINGS</h1>
+            <p>Musik</p>
+            <button id="musicToggle" class="menu-btn" onclick="toggleMusic()">OFF</button>
+            <button class="menu-btn back-btn" onclick="backToMenu()">BACK</button>
+        </div>
+
+        <div id="gameUI" style="display: none;">
+            <div class="header">
+                <h3>SUPER SOCCER</h3>
+                <h2>Skor: <span id="score">0</span></h2>
+            </div>
+            <div id="canvas-wrapper">
+                <canvas id="gameCanvas" width="800" height="400"></canvas>
+                <div id="goal-text">GOAL!!!</div>
+            </div>
+            <p class="controls">Gunakan <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> untuk bergerak</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
